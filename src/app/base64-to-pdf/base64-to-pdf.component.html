@@ -1,0 +1,11 @@
+<div class="base64-pdf-container">
+  <h1>Visor PDF</h1>
+
+  <textarea class="base64-input-area" [(ngModel)]="base64Data" placeholder="Ingresa el base64 aquí..."></textarea>
+
+  <div>
+    <button (click)="downloadPdfInIframe()">Ver PDF</button>
+    <iframe id="pdfIframe" width="100%" height="500px"></iframe>
+  </div>
+  
+</div>
